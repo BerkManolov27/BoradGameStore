@@ -73,3 +73,5 @@ On startup, the application seeds a small set of sample games, categories, and c
 ## Notes
 
 The project uses the table names agreed in the assignment: `Games`, `Categories`, `Clients`, `GamesCategories`, and `Orders`. `OrderItems` is the additional detail table required to store the multiple games in each order.
+
+Made by Berk Manolov & AI
